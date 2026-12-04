@@ -8,7 +8,7 @@ Modifier plusieurs tâches d'un coup sur toutes leurs propriétés, et voir les 
 
 | # | Fonctionnalité | Où la trouver | Ce qu'elle fait |
 | --- | --- | --- | --- |
-| 1.8 | Modifications en masse sur toutes les propriétés | Liste, tableur et Gantt d'un projet (et de ses cycles, modules, vues) : cocher des tâches | Cocher une ou plusieurs tâches (case au survol de la ligne, ou celle du groupe) fait apparaître une barre en bas, à la place de l'appel à passer à la version payante de Plane. On y **compose** les changements : état, priorité, début, échéance (ou les effacer), cycle (ou retirer du cycle), estimation, tâche parente (ou la retirer) ; responsables, libellés et modules à **ajouter**, **retirer** ou **remplacer**. « Appliquer à N tâche(s) » envoie tout en une fois. **Archiver** (tâches terminées ou annulées seulement) et **Supprimer** demandent une confirmation. Chaque tâche est traitée à part : une tâche refusée (date de début après l'échéance, membre non autorisé…) est signalée avec son motif sans bloquer les autres. |
+| 1.8 | Modifications en masse sur toutes les propriétés | Liste, tableur et Gantt d'un projet (et de ses cycles, modules, vues) : cocher des tâches | Cocher une ou plusieurs tâches (case au survol de la ligne, ou celle du groupe) fait apparaître une barre en bas, à la place du bandeau de remplacement de Plane. On y **compose** les changements : état, priorité, début, échéance (ou les effacer), cycle (ou retirer du cycle), estimation, tâche parente (ou la retirer) ; responsables, libellés et modules à **ajouter**, **retirer** ou **remplacer**. « Appliquer à N tâche(s) » envoie tout en une fois. **Archiver** (tâches terminées ou annulées seulement) et **Supprimer** demandent une confirmation. Chaque tâche est traitée à part : une tâche refusée (date de début après l'échéance, membre non autorisé…) est signalée avec son motif sans bloquer les autres. |
 | 1.11 | Dépendances dans le diagramme de Gantt | Disposition « chronologie » (Gantt) d'un projet | Les relations de Plane « bloque / bloqué par », « commence avant » et « finit avant » sont dessinées en flèches entre les barres. Une dépendance **non respectée** est en rouge pointillé, avec un point rouge au début de la tâche en cause ; le contrôle se refait en direct quand on déplace ou étire une barre. Un clic sur une flèche explique la contrainte et permet de la supprimer. Pour en créer une, on tire la poignée ronde au bout d'une barre jusqu'à une autre : « cette tâche bloque l'autre ». Une boucle (A bloque B… qui bloque A) ou un lien en double est refusé avec un message clair. |
 
 ### Règles de dates des dépendances
@@ -31,7 +31,7 @@ Une date manquante : pas de contrôle (ni conflit, ni flèche dans le Gantt, qui
 
 ![Liste des tâches](images/lot5-01-liste-selection.png)
 
-*Figure 1. Liste des tâches : cocher plusieurs tâches fait apparaître la barre de modification en masse (à la place de l'appel à passer à la version payante).*
+*Figure 1. Liste des tâches : cocher plusieurs tâches fait apparaître la barre de modification en masse (à la place du bandeau de remplacement de Plane).*
 
 2. Composez les changements : état, priorité, dates, cycle, estimation, parente ; pour les responsables, libellés et modules, choisissez **Ajouter**, **Retirer** ou **Remplacer**.
 3. Cliquez sur **Appliquer à N tâche(s)**. Chaque tâche est modifiée comme à la main, avec la même trace dans son activité ; une tâche refusée est signalée avec son motif.

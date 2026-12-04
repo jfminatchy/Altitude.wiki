@@ -57,7 +57,7 @@ Les tâches planifiées d'Altitude (report et planification des cycles, tâches 
 
 Les routes d'Altitude acceptent la clé d'API de Plane (Profil > Jetons d'accès personnels), dans l'en-tête `X-API-Key`, ainsi que la session du navigateur.
 
-- Quand une fonctionnalité existe dans l'API de la version payante de Plane, Altitude sert **le même chemin et le même format** : le SDK officiel `plane-sdk` (0.3.3) fonctionne tel quel (modèles, collections, clients, temps passé, initiatives, tableaux de bord, versions…).
+- Quand le SDK officiel prévoit déjà une fonctionnalité, Altitude sert **le même chemin et le même format** : le SDK officiel `plane-sdk` (0.3.3) fonctionne tel quel (modèles, collections, clients, temps passé, initiatives, tableaux de bord, versions…).
 - Les autres routes sont sous `/api/plus/<application>/…`.
 - Les erreurs métier répondent `400` avec un message en français : `{"error": "…"}`. Un refus de lecture sur un objet privé répond `404`, pour ne jamais confirmer qu'il existe.
 

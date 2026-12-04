@@ -1,6 +1,6 @@
 # Altitude — documentation utilisateur
 
-**Altitude** est une distribution auto-hébergée de [Plane](https://github.com/makeplane/plane), l'outil open source de gestion de projet. Elle part de l'édition Community de Plane (v1.5.1) et y ajoute **40 fonctionnalités** des offres payantes Pro, Business et Enterprise : wiki, suivi du temps, modèles, tableaux de bord, initiatives, journal d'audit, automatisations, formulaires publics, bases de données dans les pages, et d'autres encore.
+**Altitude** est une distribution auto-hébergée de [Plane](https://github.com/makeplane/plane), l'outil open source de gestion de projet. Elle part de Plane v1.5.1 et y ajoute **40 fonctionnalités** : wiki, suivi du temps, modèles, tableaux de bord, initiatives, journal d'audit, automatisations, formulaires publics, bases de données dans les pages, et d'autres encore.
 
 - **Tout est gratuit et auto-hébergé** : pas de clé de licence, pas de limite d'utilisateurs, vos données restent sur votre serveur.
 - **Le cœur de Plane n'est presque pas modifié** : chaque lot de fonctionnalités est une application à part, activée par une variable d'environnement.
