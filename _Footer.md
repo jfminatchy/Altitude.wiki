@@ -1,0 +1,1 @@
+[Altitude](https://github.com/jfminatchy/Altitude) est distribué sous licence [GNU AGPL v3](https://github.com/jfminatchy/Altitude/blob/main/LICENSE.txt), comme Plane. Projet indépendant, **non affilié à Plane Software, Inc.** ni soutenu par elle ; « Plane » est une marque de son propriétaire. · [Serveur MCP](https://github.com/jfminatchy/Altitude-MCP)
